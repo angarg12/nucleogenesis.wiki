@@ -1,3 +1,3 @@
-Welcome to the incremental_table_elements wiki!
+Welcome to the Nucleogenesis wiki!
 
 Here you will find tutorials and guides for the game.
