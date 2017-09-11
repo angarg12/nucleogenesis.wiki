@@ -11,10 +11,126 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Changed prestige formula to a sigmoid
 
 ## [2.5.14](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.14) - 2017.09.09
+- New upgrades: Synergies. Get extra production for a tier based on the number of generators of another tier.
+- Added more boosts upgrades.
 ## [2.5.13](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.13) - 2017.09.05
+- New upgrades: boosts. Get extra production for every x generators.
 ## [2.5.12](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.12) - 2017.08.31
+- Spontaneus Fission (SF) now works as a decay mode.
 ## [2.5.11](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.11) - 2017.08.27
+- Now reactions work with slows and bandwidth.
 ## [2.5.10](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.10) - 2017.08.08
+- Many more new achievements.
+## [2.5.9]
+- Added all 118 elements.
+- Alpha decay removed.
+- Now subatomic infusion is much weaker.
+## [2.5.8]
+- Now you can cycle how many generators you want to buy.
+- Upgrades that you can't afford are greyed out.
+## [2.5.7]
+- Many more reactions.
+## [2.5.6]
+- In game encyclopedia removed. RIP.
+- Fixed bug in isotopes proportion generation.
+## [2.5.5]
+- Subatomic boost now has diminishing returns.
+- Redox/reactions are now disabled on prestige.
+## [2.5.4]
+- Fixed broken encyclopedia.
+## [2.5.3]
+- Subatomic boost included.
+- Spend subatomic particles to boost your exotic production.
+- Neutrons are now radioactive.
+## [2.5.2]
+- Binding energy removed.
+## [2.5.1]
+- Ions/redox reworked.
+- Now each element only has one set of ions, instead of one for each isotope.
+## [2.5.0]
+- Dark matter implemented.
+- Second tier prestige.
+- Sacrifice all your exotic matter progress to obtain Dark matter.
+- Dark matter provides a global bonus, and a new tier of upgrades.
+## [2.4.9]
+- Exotic upgrades added.
+- Exotic upgrades are bought with exotic matter.
+- Faster toast animation.
+## [2.4.8]
+- Code refactoring and testing.
+- e+ added as misc resource.
+## [2.4.7]
+- Sidebar now has a scrollbar.
+## [2.4.6]
+- Multidecay is now displayed in the GUI.
+## [2.4.5]
+- Global upgrades text is now easier to read.
+## [2.4.4]
+- Resources are now sorted.
+## [2.4.3]
+- Now redox slots can be upgraded.
+## [2.4.2]
+- Now redox bandwidth can be upgraded.
+## [2.4.1]
+- Global upgrades implemented. These upgrades consume global resources.
+- Some global updates can be bought repeatedly.
+## [2.4.0]
+- Now isotopes support multi-decay. An isotope can decay in more than one way with different probabilities.
+## [2.3.1]
+- The redox system now works with slots/bandwidth.
+- Create and delete redox cards to create ions.
+## [2.3.0]
+- Ions revamped.
+- The redox GUI and how they work internally has been reworked.
+## [2.2.9]
+- Achievements GUI reworked.
+## [2.2.8]
+- Now table uses elements cards.
+## [2.2.7]
+- Code refactoring.
+- New tests.
+- Added a README.
+## [2.2.6]
+- 13 new elements.
+## [2.2.5]
+- More code refactoring.
+## [2.2.4]
+- Code refactoring.
+## [2.2.3]
+- New logo!
+- 10 new elements.
+## [2.2.2]
+- Exotic upgrades implemented.
+- Buy upgrades with exotic matter.
+- Exotic upgrades unlock more powerful regular upgrades.
+## [2.2.1]
+- All upgrades migrated to the new system.
+## [2.2.0]
+- Upgrade system revamped.
+- Now upgrades are in a separate tab.
+## [2.1.6]
+- Massive code cleanup.
+## [2.1.5]
+- Exotic matter production formula is now log instead of sqrt.
+## [2.1.4]
+- HTML cleanup.
+- Fixed bug in versionControl.
+## [2.1.3]
+- Exotic power balanced.
+- Now the game does a versionControl to fix older saves and not break compatibility.
+## [2.1.2]
+- More test fixes.
+## [2.1.1]
+- Code cleanup and fixes.
+## [2.1.0]
+- Introduced exotic matter. 
+- Reset your progress to obtain exotic matter.
+- Use exotic matter to boost your production or buy new upgrades.
+## [2.0.1]
+- Fixed how numbers are displayed.
+## [2.0.0]
+- v2: Nucleogenesis.
+- Version 2 is a complete rework of The Incremental Table of the Elements.
 
 ***
 # Template Changelog Entry..
