@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
+## [2.5.16] - 2017.23.09
+- Global upgrades are hidden by default.
+- Buy All upgrades button.
+- Toggle to hide bought upgrades.
+- Offline progression added. Caps at 1 hour.
+- Periodic Table dark upgrade removed. Now the table appears automatically after generating dark matter.
+- Overhaul of elements purchase. All elements cost a flat 1 dark matter, but have a chance to succeed. The chance increases by accumulating isotopes of the target element.
+
 ## [2.5.15](https://github.com/HeinousTugboat/nucleogenesis/releases/tag/2.5.15) - 2017.09.09
 ### Changed
 - Changed prestige formula to a sigmoid
