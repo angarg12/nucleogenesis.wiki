@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
+## [2.6.0] - 2017.08.10
+- Now elements work with slots.
+- Instead of producing all elements at all times, players have a number of slots where they can select elements.
+- Only selected elements will produce resources.
+- Modified code to use swarmformat for numbers. Players can customize the formatting.
+- Now players can spend multiple dark matter when buying new elements.
+- Now all elements are unlocked. However, synthetic elements cannot be purchased, and can only be unlocked indirectly.
+
 ## [2.5.16] - 2017.23.09
 - Global upgrades are hidden by default.
 - Buy All upgrades button.
