@@ -6,7 +6,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
-## [2.6.0] - 2017.08.10
+## [2.7.0](https://github.com/angarg12/nucleogenesis/commit/23c59f6e8fc3b33f4adbd03a4b3f17d5a7fa9cb6) - 2017.11.06
+- New mechanic: Fusion!
+- Spend large quantities of energy and matter for a small chance to fuse two isotopes together and create new elements.
+- Fusion is unlocked as a new mechanic.
+- Generators power and prices balanced.
+- Many more production upgrades.
+- Now exotic prestige has a cooldown of 1 hour to avoid (or reduce) exploits.
+- Exotic matter production dramatically decreased. Diminishing returns are much stronger.
+
+## [2.6.1](https://github.com/angarg12/nucleogenesis/tree/a2cdef45cc7022e06ef75c6d826d568b6a849561) - 2017.10.08
+- New mechanics-oriented exotic upgrades.
+- These upgrades have synergies with resources properties, e.g. ions, molecules, etc.
+
+## [2.6.0] - 2017.10.01
 - Now elements work with slots.
 - Instead of producing all elements at all times, players have a number of slots where they can select elements.
 - Only selected elements will produce resources.
@@ -14,7 +27,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Now players can spend multiple dark matter when buying new elements.
 - Now all elements are unlocked. However, synthetic elements cannot be purchased, and can only be unlocked indirectly.
 
-## [2.5.16] - 2017.23.09
+## [2.5.16] - 2017.09.23
 - Global upgrades are hidden by default.
 - Buy All upgrades button.
 - Toggle to hide bought upgrades.
