@@ -1,12 +1,12 @@
-# Getting Started Guide
-
 ## Introduction:
 
-	Nucleogenesis is an idle game based on the periodic table of the elements and the reactions involved. It starts off with a few hydrogen atoms but quickly progresses into a deep game with many complicated reactions. If you have played before on the GitHub version, I recommend you export your save and import it at the dev version (https://nucleo.heinous.industries/)
+	Nucleogenesis is an idle game based on the periodic table of the elements and the reactions involved. 
+It starts off with a few hydrogen atoms but quickly progresses into a deep game with many complicated reactions. If you have played before on the GitHub version, I recommend you export your save and import it at the dev version (https://nucleo.heinous.industries/)
 
 ## Early Game:
 
-	After you start out, keep collecting hydrogen and buying upgrades when available. At this stage, the game isn’t far from typical idle games like cookie clicker. Keep buying upgrades whenever you have enough hydrogen and try to keep your generators balanced.
+	After you start out, keep collecting hydrogen and buying upgrades when available. 
+At this stage, the game isn’t far from typical idle games like cookie clicker. Keep buying upgrades whenever you have enough hydrogen and try to keep your generators balanced.
 
 ## First Exotic Matter Prestige:
 
