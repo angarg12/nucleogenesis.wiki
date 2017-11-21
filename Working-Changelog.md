@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
+## [2.7.1](https://github.com/angarg12/nucleogenesis/commit/d5e87e66adeb283fb386050e5be69b73d8b01c62) - 2017.11.21
+- Fixed bug where exotic upgrades weren't visible.
+- The abundance of elements has been balanced for a number of early elements. Now it should be easier to purchase a number of elements.
+- Now decay and isotopes happen even with low probability.
+- Exotic power and dark power boosted x10.
+- Exotic upgrades prices balanced.
+
 ## [2.7.0](https://github.com/angarg12/nucleogenesis/commit/23c59f6e8fc3b33f4adbd03a4b3f17d5a7fa9cb6) - 2017.11.06
 - New mechanic: Fusion!
 - Spend large quantities of energy and matter for a small chance to fuse two isotopes together and create new elements.
