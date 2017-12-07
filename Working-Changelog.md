@@ -6,6 +6,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
+## [2.8.0](https://github.com/angarg12/nucleogenesis/commit/605d72b8ff31d118819d67126234719fcf53222e) - 2017.12.07
+- Now prestige counts historic production instead of current count.
+- Prestige cooldown removed.
+- Hide and sorting of upgrades and exotic upgrades.
+- Exotic and dark prestige formulas modified.
+- Bugfix: Isotopes with very long half lives would not decay.
+- Sidebar only shows resources from this run.
+- Now fusion area can be adjusted.
+- One extra matter slot.
+- Added missing abundance for very rare elements.
+- Now prestige shows breakdown of production by resource.
+- Offline gains can be upgraded.
+- New mechanic: electronegativity.
+
 ## [2.7.1](https://github.com/angarg12/nucleogenesis/commit/d5e87e66adeb283fb386050e5be69b73d8b01c62) - 2017.11.21
 - Fixed bug where exotic upgrades weren't visible.
 - The abundance of elements has been balanced for a number of early elements. Now it should be easier to purchase a number of elements.
