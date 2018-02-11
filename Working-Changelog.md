@@ -6,6 +6,21 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased](https://github.com/angarg12/nucleogenesis)
 
+## [2.8.1](https://github.com/angarg12/nucleogenesis/commit/93915b115af88601eb6dd54f1d1978a97984699f) - 2018.02.11
+- Mechanics are now unlocked at certain milestones.
+- Replaced offline gains by faster ticks.
+- Infusion is now passively applied.
+- Automation dark upgrades.
+- Activate/deactive all toggle in Redox/Reactions.
+- Lifetime statistics tab.
+- Toggle to hide lifetime statistics.
+- Exotic matter increased.
+- Element purchase bonus is now multiplicative.
+- Dark matter production increased.
+- Now savegame is exported to a file.
+- Buy all upgrades function added.
+- Many new isotopes added.
+
 ## [2.8.0](https://github.com/angarg12/nucleogenesis/commit/605d72b8ff31d118819d67126234719fcf53222e) - 2017.12.07
 - Now prestige counts historic production instead of current count.
 - Prestige cooldown removed.
