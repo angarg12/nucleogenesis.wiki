@@ -4,6 +4,8 @@ This wiki page tracks isotopes that could be included in the game, but aren't ye
 ** 11Be - also has decay type not implemented for a small percent of decay.
 ** 39S
 ** 45Ar
+** 51Ca
+** 75Zn
 * Their decay product is not present yet.
 * Their decay type is not implemented.
 * Their half life is too small.
