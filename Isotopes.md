@@ -1,6 +1,4 @@
-# [Isotopes](https://en.wikipedia.org/wiki/Isotope)
-
-Isotopes are different atoms of the same element. Each isotope vary in the number of neutrons in the atom.
+[Isotopes](https://en.wikipedia.org/wiki/Isotope) are different atoms of the same element. Each isotope vary in the number of neutrons in the atom.
 
 Each element has a number of isotopes with different abundance. Generation of isotopes is proportional to this abundance.
 
